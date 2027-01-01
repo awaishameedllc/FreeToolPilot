@@ -1,4 +1,4 @@
-import {a as PDFDocument,editorRenderer} from "./PdfTools-eUwp0otx.js"
+import {a as PDFDocument,editorRenderer} from "./PdfTools-eUwp0otx.js?v=106a"
 const pdfjs=editorRenderer(), $=id=>document.getElementById(id)
 const host=$('editor'),sheet=$('ed-sheet'),pen=sheet.getContext('2d'),commands=[...host.querySelectorAll('[data-mode]')]
 const message=s=>$('ed-message').textContent=s

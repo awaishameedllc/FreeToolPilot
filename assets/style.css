@@ -149,3 +149,12 @@ summary{cursor:pointer;font-weight:600;font-size:16px}
 .prose summary:focus-visible{outline-offset:1px}
 @media(max-width:680px){.guidesnav{gap:10px}.inner .toolcard p{font-size:12px;overflow-wrap:anywhere}.guidebox{font-size:14px}.ed-head{gap:12px}}
 
+
+.socials{display:flex;align-items:center;justify-content:center;gap:19px;flex-wrap:wrap}
+.socials a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:560;padding:9px 0}
+.socials a:hover{color:var(--accent)}
+.socials a:nth-child(2) svg{color:#dd3979}
+.socials a:nth-child(3) svg{color:#1474c0}
+.dark .socials a:nth-child(3) svg{color:#82bbff}
+@media(max-width:1120px){.footnav{flex-direction:column;gap:14px;text-align:center}.footnav>div{justify-content:center}}
+@media(max-width:520px){.socials{gap:13px}.socials a{gap:4px;font-size:13px}.socials a svg{width:17px}}

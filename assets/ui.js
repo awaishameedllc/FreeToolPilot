@@ -79,7 +79,7 @@ if(location.protocol==='file:'){
  document.head.append(bundle)
  }
 }else if(el('utility')||el('editor')){
- (el('editor')?import('./editor.js'):import('./index-BOZ-BCTU.js')).catch(()=>(el('utility')||el('ed-message')).textContent='The tool could not load. Check your connection and refresh this page.')
+ (el('editor')?import('./editor.js?v=106a'):import('./index-BOZ-BCTU.js')).catch(()=>(el('utility')||el('ed-message')).textContent='The tool could not load. Check your connection and refresh this page.')
 }
 
 
@@ -94,7 +94,7 @@ function filterGuides(){
 }
 if(el('article-search')){
  el('article-search').oninput=filterGuides
- el('topic').onchange=filterGuides
+ el('topic').onchange=el('topic').oninput=filterGuides
  filterGuides()
 }
 if(el('clearPrefs'))el('clearPrefs').onclick=()=>{
