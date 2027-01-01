@@ -23,3 +23,7 @@
 #ed-lines button{max-width:100%;white-space:normal;text-align:left}
 #ed-work{margin-top:16px}
 @media(max-width:650px){#editor{padding:11px}.ed-head{font-size:13px}.ed-strip{gap:5px}#editor button{padding:8px 9px;font-size:13px}#exportpdf{width:100%}.ed-desk{padding:5px}.ed-paging{font-size:13px}}
+
+#ed-type{font-size:13px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere;margin:5px 0}
+#editor #fontsz{width:94px}
+#editor #ed-text{line-height:1.4}
