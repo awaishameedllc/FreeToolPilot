@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awaishameedllc.github.io/FreeToolPilot/sitemap.xml

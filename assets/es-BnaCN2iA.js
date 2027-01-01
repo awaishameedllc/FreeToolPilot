@@ -1,0 +1,1 @@
+export{an as degrees}from"./PdfTools-eUwp0otx.js";
