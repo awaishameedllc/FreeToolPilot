@@ -1,0 +1,25 @@
+#editor{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--surface);margin-top:16px}
+#editor.drag{outline:3px dashed var(--blue)}
+.ed-head,.ed-strip,.ed-strip label{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.ed-strip{margin:10px 0}
+#editor button,.ed-open,#editor input,#ed-text{padding:9px 13px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font-size:14px;font-weight:550}
+#editor button:is(:hover,[aria-pressed=true]):enabled{background:var(--hover);border-color:var(--accent);color:var(--accent)}
+#editor button:disabled{opacity:.45;cursor:default}
+#editor :is(#exportpdf,#ed-apply),.ed-open{background:#205ce4;color:#fff;cursor:pointer}
+.ed-open{position:relative;overflow:hidden}
+#editor #openpdf{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.ed-open:focus-within{outline:3px solid var(--ink)}
+.ed-strip label{font-size:14px}
+#ed-name{flex:1;min-width:130px;overflow-wrap:anywhere}
+#ed-message,.ed-warn{font-size:14px;color:var(--muted);margin:14px 0 0}
+#ed-message{padding:13px;background:var(--sub);border-radius:9px}
+#editor #ink{width:42px;height:34px;padding:2px}
+#fontsz{width:72px}
+.ed-desk{max-height:78vh;overflow:auto;background:#cbd5e1;border-radius:9px;padding:12px}
+#ed-sheet{display:block;background:#fff;margin:auto;box-shadow:0 1px 6px #18273840;touch-action:none;cursor:crosshair;max-width:none}
+.ed-paging{justify-content:center}
+#ed-text{width:100%;margin-top:6px;font-size:16px}
+#ed-lines{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;max-height:260px;overflow:auto;overflow-wrap:anywhere}
+#ed-lines button{max-width:100%;white-space:normal;text-align:left}
+#ed-work{margin-top:16px}
+@media(max-width:650px){#editor{padding:11px}.ed-head{font-size:13px}.ed-strip{gap:5px}#editor button{padding:8px 9px;font-size:13px}#exportpdf{width:100%}.ed-desk{padding:5px}.ed-paging{font-size:13px}}

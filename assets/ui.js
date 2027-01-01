@@ -73,12 +73,42 @@ document.addEventListener('keydown',e=>{
 })
 if(location.protocol==='file:'){
  for(const a of document.links)if(a.getAttribute('href').endsWith('/'))a.href+='index.html'
- if(el('utility')){
+ if(el('utility')||el('editor')){
  const bundle=document.createElement('script')
  bundle.src=base+'assets/local.js'
  document.head.append(bundle)
  }
-}else if(el('utility')){
- import('./index-BOZ-BCTU.js').catch(()=>el('utility').textContent='The tool could not load. Check your connection and refresh this page.')
+}else if(el('utility')||el('editor')){
+ (el('editor')?import('./editor.js'):import('./index-BOZ-BCTU.js')).catch(()=>(el('utility')||el('ed-message')).textContent='The tool could not load. Check your connection and refresh this page.')
 }
+
+
+function filterGuides(){
+ const phrase=el('article-search').value.toLowerCase().trim().split(/\s+/),topic=el('topic').value
+ let count=0
+ for(const card of document.querySelectorAll('a[data-topic]')){
+ card.hidden=(!!topic&&card.dataset.topic!==topic)||!phrase.every(s=>card.textContent.toLowerCase().includes(s))
+ if(!card.hidden)count++
+ }
+ el('matches').textContent=count?count+(count===1?' guide':' guides'):'No results. Try a different topic or phrase.'
+}
+if(el('article-search')){
+ el('article-search').oninput=filterGuides
+ el('topic').onchange=filterGuides
+ filterGuides()
+}
+if(el('clearPrefs'))el('clearPrefs').onclick=()=>{
+ if(!confirm('Clear your saved tools and reset the theme on this browser?'))return
+ try{
+ localStorage.removeItem('pilot-saved')
+ localStorage.removeItem('freetoolpilot-theme')
+ document.documentElement.classList.remove('dark')
+ saved.clear();update();notify('Preferences cleared')
+ }catch{notify('Check your browser storage settings')}
+}
+window.addEventListener('pageshow',()=>{try{
+ saved=new Set(JSON.parse(localStorage.getItem('pilot-saved')||'[]').filter(s=>catalog.some(t=>t[0]===s)))
+ document.documentElement.classList.toggle('dark',localStorage.getItem('freetoolpilot-theme')==='dark')
+ update()
+}catch{}})
 

@@ -134,3 +134,18 @@ summary{cursor:pointer;font-weight:600;font-size:16px}
 @media(max-width:680px){.flight{width:103%;left:51%;top:12px}.hero .wrap{padding:35px 0 25px}.hero p{margin-top:13px}.toolcard h3{letter-spacing:-.02em}}
 @media(min-width:681px) and (max-width:940px){.flight{top:-69px}}
 
+
+.guidesnav,.guidebox{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:25px 0}
+.guidesnav input,.guidesnav select{font:inherit;padding:13px 16px;color:var(--ink);background:var(--surface);border-radius:12px;border:1px solid var(--line);max-width:100%}
+.guidesnav input{width:min(100%,440px)}
+.guidesnav span{color:var(--muted);font-size:14px}
+.guidebox,.example{padding:20px;background:var(--sub);border:1px solid var(--line);border-radius:15px;margin:26px 0}
+.guidebox{justify-content:space-between}
+.prose .example h2{font-size:18px;margin:0;color:var(--accent)}
+.prose .example p{margin:6px 0 0}
+#clearPrefs{background:#165ae9;color:white;padding:12px 17px;border-radius:9px;font:600 14px Inter}
+#utility img{max-width:100%}
+.inner .toolcard p{font-size:13.5px}
+.prose summary:focus-visible{outline-offset:1px}
+@media(max-width:680px){.guidesnav{gap:10px}.inner .toolcard p{font-size:12px;overflow-wrap:anywhere}.guidebox{font-size:14px}.ed-head{gap:12px}}
+
